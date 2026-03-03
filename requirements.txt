@@ -1,0 +1,14 @@
+# 核心视觉库
+opencv-python>=4.8.0
+mediapipe>=0.10.9
+numpy>=1.24.3
+
+# UI 库
+pyqt5>=5.15.9
+Pillow>=10.0.0
+
+# 音频播放（用于警报）
+playsound>=1.3.0
+
+# 深度相机预留接口
+pyrealsense2>=2.53.1
